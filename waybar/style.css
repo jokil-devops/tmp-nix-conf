@@ -1,0 +1,128 @@
+* {
+  font-family: "JetBrainsMono Nerd Font", "Symbols Nerd Font", sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  border: none;
+  border-radius: 0;
+  min-height: 0;
+}
+
+window#waybar {
+  background: transparent;
+  color: #cdd6f4;
+}
+
+/* Общий стиль островков */
+#workspaces,
+#window,
+#clock,
+#tray,
+#cpu,
+#memory,
+#pulseaudio,
+#network,
+#battery {
+  background-color: rgba(30, 30, 46, 0.92);
+  color: #cdd6f4;
+  padding: 4px 12px;
+  border-radius: 12px;
+  border: 1px solid rgba(137, 180, 250, 0.25);
+}
+
+#window {
+  color: #a6adc8;
+  font-weight: 500;
+}
+
+window#waybar.empty #window {
+  background: transparent;
+  border: none;
+}
+
+/* Воркспейсы */
+#workspaces {
+  padding: 4px 6px;
+}
+
+#workspaces button {
+  padding: 0 8px;
+  margin: 0 2px;
+  color: #7f849c;
+  border-radius: 8px;
+  transition: all 0.2s ease;
+}
+
+#workspaces button:hover {
+  background-color: rgba(137, 180, 250, 0.15);
+  color: #cdd6f4;
+}
+
+#workspaces button.active {
+  background-color: #89b4fa;
+  color: #1e1e2e;
+}
+
+#workspaces button.urgent {
+  background-color: #f38ba8;
+  color: #1e1e2e;
+}
+
+/* Индивидуальные акценты модулей */
+#clock {
+  color: #cba6f7;
+  border-color: rgba(203, 166, 247, 0.3);
+}
+
+#cpu {
+  color: #fab387;
+}
+
+#memory {
+  color: #f9e2af;
+}
+
+#pulseaudio {
+  color: #89dceb;
+}
+
+#pulseaudio.muted {
+  color: #6c7086;
+}
+
+#network {
+  color: #89b4fa;
+  transition: background-color 0.2s ease;
+}
+
+#network:hover {
+  background-color: rgba(137, 180, 250, 0.2);
+}
+
+#network.disconnected {
+  color: #f38ba8;
+}
+
+#battery {
+  color: #a6e3a1;
+}
+
+#battery.warning:not(.charging) {
+  color: #f9e2af;
+}
+
+#battery.critical:not(.charging) {
+  background-color: #f38ba8;
+  color: #1e1e2e;
+}
+
+/* Всплывающие подсказки (календарь, IP) */
+tooltip {
+  background-color: #1e1e2e;
+  border: 1px solid #89b4fa;
+  border-radius: 12px;
+}
+
+tooltip label {
+  color: #cdd6f4;
+  padding: 6px;
+}
