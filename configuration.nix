@@ -101,7 +101,7 @@
 
   # --- 7. Пользователь ---
   # Замените "user" на ваше имя пользователя
-  users.users.user = {
+  users.users.Ilkham = {
     isNormalUser = true;
     description = "User";
     extraGroups = [ "networkmanager" "wheel" "video" ];
